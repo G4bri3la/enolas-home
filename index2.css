@@ -1,0 +1,182 @@
+#conteiner {
+    grid-template-columns: 1fr;
+    grid-template-areas:"cabecalho"
+                        "a1"
+                        "a2"
+                        "a3";
+    gap: 1;
+}
+
+#a1 {
+    grid-area: a1;
+}
+
+h1{
+    background-color: rgb(253, 126, 126);
+    margin-right: auto;
+    margin-left: auto;
+    justify-content: center;
+}
+
+#cabecalho{
+    grid-area: cabecalho;
+    display: flex;
+}
+
+li{
+font-size: 30px;   
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+}
+ 
+h2{
+margin-right: auto;
+margin-left: auto;
+justify-content: center;
+margin-top: 25px;
+font-size: 40px;
+}
+
+#a2{
+    grid-area: a2;
+    display: flex;
+}
+
+h3{
+    font-size: 30px;
+background-color: rgb(255, 245, 156);
+    margin-right: auto;
+    margin-left: auto;
+}
+
+#a3{
+grid-area: a3;
+
+}
+
+p{
+    font-size: 30px;
+}
+
+#mi{
+height: 500px;
+    width: 600px;
+}
+
+h4{
+font-size: 30px;
+background-color: rgb(100, 77, 35);
+    margin-right: auto;
+    margin-left: auto;    
+}
+
+h5{
+font-size: 30px;
+background-color: rgb(61, 85, 41);
+    margin-right: auto;
+    margin-left: auto;     
+}
+
+#ma{
+    height:600px ;
+    width:600px ;
+}
+
+#he{
+    height:600px ;
+    width:600px ;
+}
+
+h6{
+font-size: 30px;
+background-color: rgb(82, 147, 167);
+    margin-right: auto;
+    margin-left: auto;     
+}
+
+#lo{
+    height:600px ;
+    width:600px ;
+}
+
+@media screen and (max-width:1200px){
+  #conteiner {
+    grid-template-columns: 1fr;
+    grid-template-areas:"cabecalho"
+                        "a1"
+                        "a2"
+                        "a3";
+    gap: 1;
+}
+
+#a1 {
+    grid-area: a1;
+}
+
+h1{
+    background-color: rgb(253, 126, 126);
+    margin-right: auto;
+    margin-left: auto;
+    justify-content: center;
+}
+
+#cabecalho{
+    grid-area: cabecalho;
+    display: flex;
+}
+
+li{
+font-size: 30px;   
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+}
+
+h2{
+margin-right: auto;
+margin-left: auto;
+justify-content: center;
+margin-top: 25px;
+font-size: 40px;
+}
+
+#a2{
+    grid-area: a2;
+    display: flex;
+}
+
+h3{
+    font-size: 30px;
+background-color: rgb(255, 245, 156);
+    margin-right: auto;
+    margin-left: auto;
+}
+
+#a3{
+grid-area: a3;
+
+}
+
+p{
+    font-size: 30px;
+}
+
+h4{
+font-size: 30px;
+background-color: rgb(100, 77, 35);
+    margin-right: auto;
+    margin-left: auto;    
+}
+
+h5{
+font-size: 30px;
+background-color: rgb(61, 85, 41);
+    margin-right: auto;
+    margin-left: auto;     
+}
+
+h6{
+font-size: 30px;
+background-color: rgb(82, 147, 167);
+    margin-right: auto;
+    margin-left: auto;     
+}
+
+}

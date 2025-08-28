@@ -1,0 +1,174 @@
+#conteiner{
+grid-template-columns: 1fr;
+grid-template-areas:"cabecalho" 
+                    "a1"
+                    "a2";
+gap: 5px;
+}
+
+h1{
+    background-color: rgb(211, 201, 59);
+    margin-right: auto;
+    margin-left: auto;
+    justify-content: center;
+}
+
+#cabecalho{
+grid-area: cabecalho;
+display: flex;
+}
+
+#a1{
+grid-area: a1;
+}
+
+h2{
+background-color: rgb(248, 242, 159);
+    margin-right: auto;
+    margin-left: auto;
+    justify-content: center;    
+}
+
+#a2{
+grid-area: a2;
+}
+
+h3{
+background-color: rgb(248, 202, 159);
+    margin-right: auto;
+    margin-left: auto;
+    justify-content: center;       
+}
+
+#b1{
+height: 500px;
+    width: 500px;
+}
+
+#b2{
+height: 500px;
+    width: 500px;
+}
+
+#b3{
+height: 500px;
+    width: 500px;
+}
+
+#b4{
+height: 500px;
+    width: 500px;
+}
+
+#b5{
+height: 500px;
+    width: 500px;
+}
+
+#b6{
+height: 500px;
+    width: 500px;
+}
+
+#b7{
+height: 500px;
+    width: 500px;
+}
+
+#b8{
+height: 500px;
+    width: 500px;
+}
+
+#b9{
+height: 500px;
+    width: 500px;
+}
+
+#b10{
+height: 500px;
+    width: 500px;
+}
+
+#b11{
+height: 500px;
+    width: 500px;
+}
+
+#b12{
+height: 500px;
+    width: 500px;
+}
+
+@media screen and (max-width:1200px ){
+    #conteiner{
+     grid-template-columns: 1fr;
+grid-template-areas:"cabecalho" 
+                    "a1"
+                    "a2";
+gap: 5px;   
+    }
+
+    h1{
+        background-color: rgb(211, 201, 59);
+    margin-right: auto;
+    margin-left: auto;
+    justify-content: center;}
+
+    #cabecalho{
+grid-area: cabecalho;
+display: flex;
+}
+
+#a1{
+grid-area: a1;
+}
+
+h2{
+background-color: rgb(248, 242, 159);
+    margin-right: auto;
+    margin-left: auto;
+    justify-content: center;    
+}
+
+#a2{
+grid-area: a2;
+}
+
+h3{
+background-color: rgb(248, 202, 159);
+    margin-right: auto;
+    margin-left: auto;
+    justify-content: center;       
+}
+
+#b1{
+height: 500px;
+    width: 500px;
+}
+
+#b2{
+height: 500px;
+    width: 500px;
+}
+
+#b3{
+height: 500px;
+    width: 500px;
+}
+
+#b4{
+height: 500px;
+    width: 500px;
+}
+
+#b5{
+height: 500px;
+    width: 500px;
+}
+
+#b6{
+height: 500px;
+    width: 500px;
+}
+}
